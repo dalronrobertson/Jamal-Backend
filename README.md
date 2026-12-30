@@ -53,7 +53,7 @@ If these commands return versions, then you have the necessary installations to 
 
 Open a terminal/command prompt and navigate to the folder where you want to clone the repository. Run the following command:
 
-    git clone https://github.com/AGuyNamedDJ/Jamal-Backend.git
+    git clone https://github.com/dalronrobertson/Jamal-Backend.git
 
 2. Navigate to the project directory
 
@@ -722,7 +722,7 @@ This project is developed and maintained by Dalron J. Robertson.
 For any questions or concerns, you can reach out to me through the following methods:
 
 - Email: dalronj.robertson@gmail.com
-- Github: [AGuyNamedDJ](https://github.com/AGuyNamedDJ)
+- Github: [dalronrobertson](https://github.com/dalronrobertson)
 - LinkedIn: [Dalron J. Robertson](https://www.linkedin.com/in/dalronjrobertson/)
 - Website: [dalronjrobertson.com](https://dalronjrobertson.com)
 - YouTube: [AGNDJ](https://youtube.com/@AGNDJ)

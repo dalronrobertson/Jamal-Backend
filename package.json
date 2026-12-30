@@ -17,15 +17,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AGuyNamedDJ/Jamal-Backend.git"
+    "url": "git+https://github.com/dalronrobertson/Jamal-Backend.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/AGuyNamedDJ/Jamal-Backend/issues"
+    "url": "https://github.com/dalronrobertson/Jamal-Backend/issues"
   },
-  "homepage": "https://github.com/AGuyNamedDJ/Jamal-Backend#readme",
+  "homepage": "https://github.com/dalronrobertson/Jamal-Backend#readme",
   "dependencies": {
     "bcrypt": "^5.1.0",
     "cors": "^2.8.5",
